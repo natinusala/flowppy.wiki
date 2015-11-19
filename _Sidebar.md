@@ -4,3 +4,7 @@
 * [[Exemples d'utilisation]]
 * [[Dépendances]]
 * [[Installation]]
+
+**Spécifications techniques**
+* [[Conception objet]]
+* [[Architecture interne]]
