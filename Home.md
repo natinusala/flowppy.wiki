@@ -1,1 +1,1 @@
-Welcome to the opdis-flow-control-graph wiki!
+Bienvenue sur le wiki du projet ! Utilisez le menu sur la droite pour naviguer entre les pages.
