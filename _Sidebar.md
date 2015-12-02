@@ -3,7 +3,7 @@
 * [[Fonctionnalités]]
 * [[Exemples d'utilisation]]
 * [[Dépendances]]
-* [[Installation]]
+* [[Installation sous Debian et dérivés]]
 * [[Pour les développeurs]]
 
 **Spécifications techniques**
