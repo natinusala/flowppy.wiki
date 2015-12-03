@@ -3,3 +3,11 @@ Ce programme en Python (3.4) consiste en la génération d’un graphe de flot d
 Le type de graphe ainsi que le moteur utilisé pour désassembler sont abstraits, ce qui permet d’avoir plusieurs rendus différents et une prise en charge de plusieurs langages de programmation.
 
 Le programme se base sur plusieurs modules externes en Python (principalement `networkx`) ainsi que sur des utilitaires tels qu’`opdis` ou `graphviz` (liste détaillée plus bas).
+
+###Améliorations possibles
+* interface graphique dynamique
+* version intégrée à un site web
+* exécution pas à pas liée au graphe
+* gestion des fonctions avec une pile
+* extraction des données du SVG pour obtenir le placement des noeuds
+* écrire des drivers pour d'autres langages : Java, C#, Smali...
